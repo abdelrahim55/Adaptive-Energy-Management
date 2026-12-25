@@ -1,4 +1,3 @@
-:::writing{variant="document" id="62841"}
 # Adaptive Energy Management – Energy Lab
 
 An intelligent energy management system powered by **Reinforcement Learning**, featuring MAPPO and Double DQN agents inside an interactive 3D energy simulation environment.
