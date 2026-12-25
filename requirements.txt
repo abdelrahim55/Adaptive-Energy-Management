@@ -1,0 +1,4 @@
+-r source_code/requirements-rl.txt
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+tzdata>=2024.1

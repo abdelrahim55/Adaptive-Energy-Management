@@ -1,0 +1,11 @@
+AEM Energy Lab validation
+=========================
+Original source archive: 218 files verified byte-for-byte against the supplied ZIP.
+Original research tests: 144 passed.
+Integration tests: 16 passed (13 trained checkpoint tests, two direct rollout parity tests, one catalog/error test).
+All 13 original checkpoints loaded using original CPU inference. 168-hour outage stress episode from 2016-02-01, 28 outage hours, validated per-step load balance, and zero import/export when grid unavailable.
+Two direct parity tests: applied flows, actions, reward, cost, and SOC agreed with original rollout at absolute tolerance 1e-12, zero relative tolerance.
+Browser smoke test: Chromium headless with software WebGL at 1440x900. Loaded production UI, ran real Python-backed episode, rendered 3D scene, moved hour slider, stepped forward, changed battery camera and inspector, compared trained models, ran Double DQN, no JavaScript page errors.
+Preview.png: real screenshot of the production WebGL UI at hour 14 with original Improved MAPPO seed17 data.
+Windows Start.bat and GTX 1050 Ti performance have not been tested on the user's PC.
+The art is a representative procedurally modeled residential site, not a photorealistic rendering or a real geospatial survey.
