@@ -140,5 +140,4 @@ GitHub: [@abdelrahim55](https://github.com/abdelrahim55)
 
 ---
 
-**Adaptive Energy Management – Reinforcement Learning Research Project**
-:::
+
